@@ -14,9 +14,9 @@
         <java.version>21</java.version>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <spring-boot.version>4.1.2</spring-boot.version>
-        <spring-cloud.version>2025.1.4</spring-cloud.version>
-        <spring-cloud-circuitbreaker.version>5.0.3</spring-cloud-circuitbreaker.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
+        <spring-cloud.version>2026.0.0</spring-cloud.version>
+        <spring-cloud-circuitbreaker.version>5.1.0</spring-cloud-circuitbreaker.version>
     </properties>
 
     <dependencyManagement>
@@ -24,7 +24,7 @@
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-configuration-processor</artifactId>
-                <version>4.1.2</version>
+                <version>4.2.0</version>
             </dependency>
             <dependency>
                 <groupId>org.springframework.cloud</groupId>
