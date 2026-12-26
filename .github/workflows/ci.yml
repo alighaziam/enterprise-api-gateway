@@ -60,6 +60,12 @@ jobs:
       - name: Build container image
         run: docker build --tag enterprise-api-gateway:${{ github.sha }} .
 
+      - name: Build offline Ubuntu image
+        run: docker build --file Dockerfile.offline --tag enterprise-api-gateway:offline-${{ github.sha }} .
+
+      - name: Verify offline image Java runtime
+        run: docker run --rm --entrypoint /opt/java/bin/java enterprise-api-gateway:offline-${{ github.sha }} -version
+
       - name: Start local integration stack
         run: |
           docker tag enterprise-api-gateway:${{ github.sha }} enterprise-api-gateway:local
